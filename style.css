@@ -1,0 +1,43 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0c001a; /* 深邃的星空紫 */
+    font-family: 'KaiTi', 'STKaiti', 'SimSun', serif; /* 优先使用更具美感的楷体 */
+}
+
+#particle-canvas {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+#message-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+    z-index: 2;
+    pointer-events: none; /* 让鼠标可以穿透文字层 */
+    text-shadow: 0 0 10px rgba(255, 204, 255, 0.7);
+}
+
+#main-message {
+    font-size: 24px;
+    line-height: 1.6;
+    margin: 0;
+    min-height: 100px; /* 防止文字跳动 */
+}
+
+#signature {
+    font-size: 20px;
+    margin-top: 20px;
+    text-align: right;
+    width: 100%;
+    opacity: 0;
+    transition: opacity 2s ease-in-out;
+}
